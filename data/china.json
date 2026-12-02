@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-11-29T16:33:28.256761",
-  "count": 147,
+  "last_updated": "2026-12-02T05:04:45.242383",
+  "count": 148,
   "launches": [
+    {
+      "id": "8b46d360-6b3b-423f-9036-d5568e485624",
+      "date": "2026-12-01",
+      "time": "01:49:00",
+      "rocket_model": "Kinetica 1",
+      "launch_site": "海阳",
+      "payload": "Tiangang Group 01",
+      "satellite_count": 1,
+      "satellite_nature": "导航",
+      "orbit_type": "LEO",
+      "result": "success",
+      "company": "中科宇航",
+      "notes": ""
+    },
     {
       "id": "13270554-4bdb-42ae-916f-1bb54492204f",
       "date": "2026-11-29",
